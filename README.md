@@ -1,2 +1,2 @@
-Githubで編集した内容
+Githubで編集した内容02
 # git_study
